@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.ezhomeinspector.app",
+    "sha256_cert_fingerprints": [
+      "84:8F:6A:66:72:DC:FD:59:0F:07:FB:74:A3:9B:D2:4C:8E:4E:35:33:49:AA:96:6B:62:42:50:31:A6:3E:C3:1C"
+    ]
+  }
+}]
